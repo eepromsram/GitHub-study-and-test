@@ -1,4 +1,4 @@
-# GitHub-study-and-test GitHub 学习考试训练营 · 官方练习母仓
+<img width="1008" height="114" alt="image" src="https://github.com/user-attachments/assets/0d298599-e6b4-4735-ba6f-6812e1d38669" /># GitHub-study-and-test GitHub 学习考试训练营 · 官方练习母仓
 
 
 本仓库是训练营的母仓。每位学员点击一次 Fork，在自己账号下得到个人练习仓 GitHub-study-and-test，在个人练习仓中完成实操任务，成绩由工作台自动检查 GitHub 仓库状态得出。
@@ -24,3 +24,6 @@ L7 Actions 与结业：启用 Actions 并跑绿工作流，提交并合并 FINAL
 详细网页操作步骤请见工作台「闯关学习」或 LAB_MANUAL.md。
 
 安全提醒：本仓库及你的个人练习仓均为公开仓库，严禁提交公司机密代码、密码或任何真实 Token。
+## 本次改动
+在学习笔记中补充了个人 GitHub 练习心得，并整理了下一步要掌握的操作。
+
